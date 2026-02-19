@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="IFOAD - Institut de Formation Ouverte et à Distance de l'Université Joseph Ki-Zerbo (UJKZ). Formations à distance, programmes, emplois du temps.">
+  <title>Accueil - IFOAD | Université Joseph Ki-Zerbo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+  <!-- HEADER -->
+  <header class="container-fluid bg-light py-2" role="banner">
+    <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
+      <img src="images/ifoad.png" alt="Logo IFOAD" width="120" height="60" loading="eager">
+      <h1 class="h4 mb-0 text-center flex-grow-1">Institut de Formation Ouverte et à Distance (IFOAD) – UJKZ</h1>
+      <img src="images/ujkz.jpg" alt="Logo Université Joseph Ki-Zerbo" width="120" height="60" loading="eager">
+    </div>
+  </header>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary" role="navigation" aria-label="Menu principal">
+    <div class="container">
+      <a class="navbar-brand" href="#">IFOAD</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Ouvrir le menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#ifo">IFOAD</a></li>
+          <li class="nav-item"><a class="nav-link" href="#ujkz">UJKZ</a></li>
+          <li class="nav-item"><a class="nav-link" href="#formations">Formations</a></li>
+          <li class="nav-item"><a class="nav-link" href="#programmes">Programmes</a></li>
+          <li class="nav-item"><a class="nav-link" href="#emplois">Emplois du temps</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacts">Contacts</a></li>
+          <li class="nav-item"><a class="nav-link" href="#maths">Traitement</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CAROUSEL -->
+  <section class="carousel-section mt-4" aria-label="Diaporama">
+    <div id="carouselExample" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Image 1"></button>
+        <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="1" aria-label="Image 2"></button>
+        <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="2" aria-label="Image 3"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="images/slide1.png" class="d-block w-100" alt="Présentation IFOAD" loading="eager">
+        </div>
+        <div class="carousel-item">
+          <img src="images/slide2.webp" class="d-block w-100" alt="Campus UJKZ" loading="lazy">
+        </div>
+        <div class="carousel-item">
+          <img src="images/slide3.jpg" class="d-block w-100" alt="Formation et numérique" loading="lazy">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev" aria-label="Précédent">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next" aria-label="Suivant">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </section>
+
+  <!-- Zone Date + Universités -->
+  <aside class="container mt-3 mb-2 py-2 px-3 bg-light rounded border">
+    <div class="row align-items-center">
+      <div class="col-12 col-md-4"><strong>Date du jour :</strong> <span id="date-jour"></span></div>
+      <div class="col-12 col-md-8">
+        <strong>Universités publiques du Burkina Faso :</strong>
+        <span class="universites-list">Université Joseph Ki-Zerbo (UJKZ), Université Nazi Boni (UNB), Université Norbert Zongo, Université Thomas Sankara (UTS), Université de Fada N'Gourma, Université de Dédougou, Université de Ouahigouya.</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- CONTENU PRINCIPAL -->
+  <main id="main-content" class="container main-content">
+    <!-- IFOAD -->
+    <section id="ifo" class="py-5">
+      <h2 class="section-title">Institut de Formation Ouverte et à Distance (IFOAD)</h2>
+      <p>L'IFOAD est une structure de l'Université Joseph Ki-Zerbo dédiée à l'enseignement à distance.</p>
+      <p><strong>Mission :</strong> permettre aux étudiants d'accéder à une formation universitaire de qualité grâce aux technologies de l'information et de la communication.</p>
+      <p>Formations adaptées aux étudiants en régime régulier et professionnel, avec supports numériques, cours en ligne et outils de suivi pédagogique.</p>
+      <p><strong>Objectif principal :</strong> favoriser l'accès à l'enseignement supérieur tout en tenant compte des contraintes géographiques et professionnelles des apprenants.</p>
+    </section>
+
+    <!-- UJKZ -->
+    <section id="ujkz" class="py-5 bg-light rounded-3">
+      <h2 class="section-title">Université Joseph Ki-Zerbo (UJKZ)</h2>
+      <p>L'Université Joseph Ki-Zerbo (UJKZ), anciennement Université de Ouagadougou, est la première université publique du Burkina Faso.</p>
+      <p><strong>Mission :</strong> formation, recherche scientifique et diffusion du savoir.</p>
+      <p>L'UJKZ regroupe plusieurs instituts et unités de formation dans les sciences exactes, humaines, sociales et de la vie.</p>
+      <p>Elle contribue au développement du Burkina Faso par la formation de cadres qualifiés et la production de connaissances scientifiques.</p>
+    </section>
+
+    <!-- FORMATIONS -->
+    <section id="formations" class="py-5">
+      <h2 class="section-title">Nos formations</h2>
+      <p>L'IFOAD propose plusieurs offres de formation destinées aux étudiants souhaitant suivre leurs études à distance ou en mode hybride.</p>
+      <p>Formations organisées selon le système <strong>Licence – Master – Doctorat (LMD)</strong>.</p>
+      <p>Compétences théoriques et pratiques en informatique, sciences appliquées et technologies numériques.</p>
+      <p><strong>Objectif :</strong> former des professionnels capables de concevoir, développer et maintenir des systèmes informatiques adaptés aux besoins des organisations.</p>
+    </section>
+
+    <!-- PROGRAMMES -->
+    <section id="programmes" class="py-5 bg-light rounded-3">
+      <h2 class="section-title">Programmes de formation</h2>
+      <p class="mb-3">Programmes structurés pour assurer une montée en compétence progressive.</p>
+      <ul class="programme-list">
+        <li><strong>Licence 1 :</strong> bases fondamentales (mathématiques, algorithmique, programmation)</li>
+        <li><strong>Licence 2 :</strong> bases de données, réseaux informatiques, développement d'applications</li>
+        <li><strong>Licence 3 :</strong> génie logiciel, systèmes informatiques, technologies web</li>
+        <li><strong>Master :</strong> spécialisation avancée (intelligence artificielle, science des données, systèmes d'information)</li>
+      </ul>
+    </section>
+
+    <!-- EMPLOIS DU TEMPS -->
+    <section id="emplois" class="py-5">
+      <h2 class="section-title">Emplois du temps</h2>
+      <p>Organisés par niveau d'étude pour faciliter la planification des activités académiques.</p>
+      <p>Chaque niveau (L1, L2, L3, Master) dispose d'un planning mensuel précisant cours, travaux dirigés et évaluations.</p>
+      <p>Permet aux étudiants de suivre régulièrement les enseignements et d'organiser efficacement leur travail personnel.</p>
+      <p><em>Les horaires sont susceptibles d'être mis à jour en fonction des contraintes académiques et pédagogiques.</em></p>
+    </section>
+
+    <!-- CONTACTS -->
+    <section id="contacts" class="py-5 bg-light rounded-3">
+      <h2 class="section-title">Contacts</h2>
+      <p class="mb-3">Pour toute information complémentaire :</p>
+      <ul class="contact-list">
+        <li><strong>Adresse :</strong> Université Joseph Ki-Zerbo, Ouagadougou, Burkina Faso</li>
+        <li><strong>Téléphone :</strong> <a href="tel:+22670000000">+226 70 00 00 00</a></li>
+        <li><strong>Email :</strong> <a href="mailto:ifoad@ujkz.bf">ifoad@ujkz.bf</a></li>
+      </ul>
+      <p class="mb-0">L'IFOAD reste disponible pour répondre aux préoccupations des étudiants et partenaires institutionnels.</p>
+    </section>
+
+    <!-- TRAITEMENT – Fonctions mathématiques (interactif) -->
+    <section id="maths" class="py-5 mb-4">
+      <h2 class="section-title">Fonctions mathématiques (Traitement)</h2>
+      <p class="mb-4">Choisissez une fonction, saisissez la valeur et cliquez sur <strong>Calculer</strong>. Les angles sont en <strong>radians</strong> pour sinus et cosinus.</p>
+      <form id="math-form" class="math-form card shadow-sm p-4">
+        <div class="row g-3 align-items-end">
+          <div class="col-12 col-md-4">
+            <label for="math-operation" class="form-label">Fonction</label>
+            <select id="math-operation" class="form-select" required>
+              <option value="carre">Carré (x²)</option>
+              <option value="racine">Racine carrée (√x)</option>
+              <option value="sinus">Sinus (sin x)</option>
+              <option value="cosinus">Cosinus (cos x)</option>
+              <option value="factorielle">Factorielle (n!)</option>
+            </select>
+          </div>
+          <div class="col-12 col-md-4">
+            <label for="math-value" class="form-label">Valeur</label>
+            <input type="number" id="math-value" class="form-control" step="any" placeholder="Ex. 5 ou 3.14" required>
+          </div>
+          <div class="col-12 col-md-4">
+            <button type="submit" class="btn btn-primary w-100">Calculer</button>
+          </div>
+        </div>
+        <div id="math-result" class="mt-4 math-result" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer mt-4" role="contentinfo">
+    <div class="container">
+      <p class="mb-0">&copy; <span id="year"></span> IFOAD – Université Joseph Ki-Zerbo. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
